@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="drawing 3.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.44097222"
+     inkscape:cx="105.44882"
+     inkscape:cy="568.06299"
+     inkscape:window-width="1366"
+     inkscape:window-height="697"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <symbol
+       id="BalloonSymbols.svg:RoundedBalloon"
+       style="stroke-linejoin:miter;stroke-miterlimit:10">
+      <title
+         id="title14">Rounded Balloon</title>
+      <rect
+         x="80"
+         y="65"
+         width="250"
+         height="120"
+         rx="32"
+         style="stroke:none"
+         id="rect14" />
+      <path
+         d="m 124,179 -30,53 78,-53"
+         style="stroke:none"
+         id="path15" />
+      <rect
+         x="75"
+         y="60"
+         width="250"
+         height="120"
+         rx="30"
+         style="fill:#eeeeee;stroke-width:3.5"
+         id="rect15" />
+      <path
+         d="m 120,175 -30,53 78,-53"
+         style="fill:#eeeeee;stroke-width:3.5"
+         id="path16-4" />
+      <rect
+         x="80"
+         y="65"
+         width="235"
+         height="105"
+         rx="25"
+         style="fill:#ffffff;stroke:none"
+         id="rect16" />
+      <path
+         d="m 132,160 -30,53 78,-53"
+         style="fill:#ffffff;stroke:none"
+         id="path17" />
+    </symbol>
+    <symbol
+       id="sjjb-landuse.svg:scrub"
+       viewBox="0 0 436.39551 323.97754">
+      <title
+         id="title8">Scrub</title>
+      <path
+         d="M 326.12841,3.6911003e-4 A 5.8277736,5.8277736 0 0 0 320.36474,5.8870891 l -0.32812,83.3984399 a 5.8277736,5.8277736 0 1 0 11.65429,0.0449 L 332.01904,5.9319891 A 5.8277736,5.8277736 0 0 0 326.12841,3.4921003e-4 Z M 280.87451,27.148809 a 5.8277736,5.8277736 0 0 0 -5.38086,8.08398 l 22.74414,56.36914 a 5.8277736,5.8277736 0 1 0 10.80859,-4.36132 l -22.74609,-56.36719 a 5.8277736,5.8277736 0 0 0 -5.42578,-3.72461 z m 94.63867,2.31445 a 5.8277736,5.8277736 0 0 0 -5.49805,3.3418 l -26.37109,54.06055 a 5.8277736,5.8277736 0 1 0 10.47461,5.10937 l 26.37109,-54.06055 a 5.8277736,5.8277736 0 0 0 -4.97656,-8.45117 z m 32.58399,20.99805 a 5.8277736,5.8277736 0 0 0 -3.98633,1.80469 l -32.30469,32.96289 a 5.8277736,5.8277736 0 1 0 8.32422,8.1582 l 32.30273,-32.96484 a 5.8277736,5.8277736 0 0 0 -4.33593,-9.96094 z m -163.57813,0.98633 a 5.8277736,5.8277736 0 0 0 -4.05859,10.00586 l 31.97461,31.97461 a 5.8277736,5.8277736 0 1 0 8.24023,-8.24024 l -31.97461,-31.97461 a 5.8277736,5.8277736 0 0 0 -4.18164,-1.76562 z m -118.39063,44.55273 a 5.8277736,5.8277736 0 0 0 -5.76367,5.886721 l -0.32812,83.39844 a 5.8277736,5.8277736 0 1 0 11.65429,0.0449 l 0.32813,-83.39844 a 5.8277736,5.8277736 0 0 0 -5.89063,-5.931641 z M 80.874515,123.14881 a 5.8277736,5.8277736 0 0 0 -5.38086,8.08398 l 22.74414,56.36914 a 5.8277736,5.8277736 0 1 0 10.808585,-4.36132 L 86.300295,126.87342 a 5.8277736,5.8277736 0 0 0 -5.42578,-3.72461 z m 94.638665,2.31445 a 5.8277736,5.8277736 0 0 0 -5.49805,3.3418 l -26.37109,54.06055 a 5.8277736,5.8277736 0 1 0 10.47461,5.10937 l 26.37109,-54.06055 a 5.8277736,5.8277736 0 0 0 -4.97656,-8.45117 z m 32.58399,20.99805 a 5.8277736,5.8277736 0 0 0 -3.98633,1.80469 l -32.30469,32.96289 a 5.8277736,5.8277736 0 1 0 8.32422,8.1582 l 32.30273,-32.96484 a 5.8277736,5.8277736 0 0 0 -4.33593,-9.96094 z m -163.57812,0.98633 a 5.8277736,5.8277736 0 0 0 -4.05859,10.00586 l 31.97461,31.97461 a 5.8277736,5.8277736 0 1 0 8.24023,-8.24024 L 48.70069,149.21326 a 5.8277736,5.8277736 0 0 0 -4.18164,-1.76562 z m 216.13866,104.52929 a 6.0006,6.0006 0 1 0 0,12 h 169.65235 a 6.0006,6.0006 0 1 0 0,-12 z m -254.57226,60 a 6.0006,6.0006 0 1 0 0,12 h 376.79687 a 6.0006,6.0006 0 1 0 0,-12 z"
+         id="path8" />
+    </symbol>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:extra-condensed;font-size:50.8px;font-family:Algerian;-inkscape-font-specification:'Algerian Extra-Condensed';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke-width:0.264583"
+       x="75.599998"
+       y="135"
+       id="text2"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         style="stroke-width:0.264583"
+         x="75.599998"
+         y="135" /></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:extra-condensed;font-size:50.8px;font-family:Algerian;-inkscape-font-specification:'Algerian Extra-Condensed';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke-width:0.264583"
+       x="100.2"
+       y="153.59999"
+       id="text3"><tspan
+         sodipodi:role="line"
+         id="tspan3"
+         style="stroke-width:0.264583"
+         x="100.2"
+         y="153.59999" /></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:extra-condensed;font-size:50.8px;font-family:Algerian;-inkscape-font-specification:'Algerian Extra-Condensed';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke-width:0.264583"
+       x="100.8"
+       y="207.60001"
+       id="text4"><tspan
+         sodipodi:role="line"
+         id="tspan4"
+         style="stroke-width:0.264583"
+         x="100.8"
+         y="207.60001" /></text>
+    <circle
+       id="path9"
+       style="fill:#000000;stroke:#000000;stroke-width:0.264583"
+       cx="84.599998"
+       cy="190.2"
+       r="0.079919413" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:extra-condensed;font-size:50.8px;font-family:Algerian;-inkscape-font-specification:'Algerian Extra-Condensed';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke-width:0.264583"
+       x="53.399998"
+       y="112.8"
+       id="text13"><tspan
+         sodipodi:role="line"
+         id="tspan13"
+         style="stroke-width:0.264583"
+         x="53.399998"
+         y="112.8">m</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:extra-condensed;font-size:25.4px;font-family:Algerian;-inkscape-font-specification:'Algerian Extra-Condensed';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke-width:0.264583"
+       x="96"
+       y="115.2"
+       id="text14"><tspan
+         sodipodi:role="line"
+         id="tspan14"
+         style="font-size:25.4px;stroke-width:0.264583"
+         x="96"
+         y="115.2">s</tspan></text>
+    <path
+       sodipodi:type="star"
+       style="fill:#d4aa00;stroke-width:0.264583"
+       id="path14"
+       inkscape:flatsided="false"
+       sodipodi:sides="4"
+       sodipodi:cx="105"
+       sodipodi:cy="83.4"
+       sodipodi:r1="7.8"
+       sodipodi:r2="3.9000001"
+       sodipodi:arg1="0"
+       sodipodi:arg2="0.78539816"
+       inkscape:rounded="0"
+       inkscape:randomized="0"
+       d="M 112.8,83.400002 107.75772,86.157718 105,91.200002 102.24228,86.157718 97.2,83.400002 102.24228,80.642285 105,75.600001 l 2.75772,5.042284 z" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:extra-condensed;font-size:16.9333px;font-family:Algerian;-inkscape-font-specification:'Algerian Extra-Condensed';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#d4aa00;stroke-width:0.264583"
+       x="46.199997"
+       y="140.40001"
+       id="text15"><tspan
+         sodipodi:role="line"
+         id="tspan15"
+         style="font-size:16.9333px;stroke-width:0.264583"
+         x="46.199997"
+         y="140.40001">interior </tspan><tspan
+         sodipodi:role="line"
+         style="font-size:16.9333px;stroke-width:0.264583"
+         x="46.199997"
+         y="161.56664"
+         id="tspan16">      design </tspan></text>
+    <path
+       sodipodi:type="star"
+       style="fill:#2b2200;stroke-width:0.264583"
+       id="path16"
+       inkscape:flatsided="false"
+       sodipodi:sides="4"
+       sodipodi:cx="60"
+       sodipodi:cy="152.4"
+       sodipodi:r1="7.4215901"
+       sodipodi:r2="3.7107951"
+       sodipodi:arg1="1.3258177"
+       sodipodi:arg2="2.1112158"
+       inkscape:rounded="0"
+       inkscape:randomized="0"
+       d="M 61.8,159.59999 58.090812,155.58197 52.8,154.19999 56.818019,150.49081 58.2,145.19999 l 3.709188,4.01802 5.290812,1.38198 -4.018019,3.70919 z" />
+  </g>
+</svg>
